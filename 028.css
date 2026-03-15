@@ -1,0 +1,227 @@
+/* css Zen Garden submission 028 - 'Atlantis' by Kevin Davis, http://alazanto.org/ */
+/* css released under Creative Commons ShareAlike License v1.0 - http://creativecommons.org/licenses/sa/1.0/  */
+/* All associated graphics copyright 2003, Kevin Davis */
+
+
+/* IMPORTANT */
+/* This design is not a template. You may not reproduce it elsewhere without the designer's written permission. */
+/* The CSS itself may freely be used for anything you wish, but the associated graphics belong to the designer. */
+/* What you may use - .css files. What you may not use - .jpg, .gif, and .png files. */
+
+/* for more work by the author, see http://alazanto.org */
+/* have a great day! :) */
+
+/******************************************************************* primary elements */
+
+body {
+    background-color: #ffffff;
+    background-image: url(flying.gif);
+    background-size: cover;           /* I-cover ang whole screen */
+    background-repeat: no-repeat;     /* Dili mag balik-balik ang image */
+    background-position: center;      /* Naa sa center ang image */
+    background-attachment: fixed;     /* Fixed sa screen, dili mo-move sa scroll */
+    color: #ccc;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+
+p { 
+	font: 11pt/16pt georgia,palatino,times,serif; 
+	text-align: left;
+}
+
+/******************************************************************* primary hyperlink styling */
+		
+a:link { 
+	font-weight: normal; 
+	text-decoration: none;
+	background-color: transparent;
+	color: #bcf;
+}
+
+a:visited { 
+	font-weight: normal; 
+	text-decoration: none;
+	background-color: transparent;
+	color: #bde;
+}
+
+a:hover, a:active { 
+	text-decoration: underline;
+	background-color: transparent;
+	color: #fff;
+}
+
+/******************************************************************* body content */
+.page-wrapper {
+	position: relative;
+	margin-top: 0px;
+	margin-left: auto;
+	margin-bottom: 0px;
+	margin-right: auto;
+	padding: 1px; /* messy method of overcoming a rendering bug in mozilla 1.4, maybe others */
+	font: 8pt/12pt georgia,palatino,times,serif;
+	color: #ddd;
+	background: #cd71ac url(flower.gif) no-repeat top center;
+    width: 749px;
+	width: 750px;
+
+}
+/* Header image for CSS Zen Garden */
+.header {
+	width: 750px;
+	height: 200px;
+	background: url(h1.gif) no-repeat center top;
+	margin: 0 auto;
+}
+h1 {
+	font-family: "Georgia", serif;
+	font-size: 48px;
+	letter-spacing: 6px;
+	color: #ffffff;
+	text-align: center;
+	margin-top: 120px
+
+   }
+	
+
+h2 {
+	font-family: "Palatino Linotype", serif;
+	font-size: 18px;
+	letter-spacing: 4px;
+	color: #fff0ff;
+	text-align: center;
+	margin-top: 10px;
+	text-shadow: 2px 2px 4px #5c005c;
+}
+header { 
+	display: block;
+}
+	header h1, header h2 { 
+		display: block;
+	}
+		
+.intro {
+	position: relative;
+	margin-top: 225px;
+	margin-left: 218px;
+	margin-bottom: 10px;
+	margin-right: 0px;
+	padding-top: 134px;
+	padding-left: 10px;
+	padding-bottom: 0px;
+	padding-right: 10px;
+	border: 0px dashed #fff;
+}
+
+	.summary {
+		float: left;
+		clear:both;
+		
+		margin-top: 0px;
+		margin-left: 0px;
+		margin-bottom: 0px;
+		margin-right: 7px;
+		width: 165px;
+		width: 175px;
+	}
+	
+	.summary p {
+		font: italic 10pt/22pt georgia,palatino,times,serif; 
+		text-align:center;
+		margin: 4px;
+		padding: 0px;
+	}
+	
+	.preamble {
+		clear: right; 
+		
+		padding-top: 0px;
+		padding-left: 0px;
+		padding-bottom: 0px;
+		padding-right: 0px;
+	}
+	
+	.intro h3 {
+		margin-top: 0px;
+		margin-left: 0px;
+		margin-bottom: 15px;
+		margin-right: 0px;
+		
+		padding-top: 1px;
+		padding-left: 0px;
+		padding-bottom: 3px;
+		padding-right: 0px;
+		
+		background-color: transparent;
+		font: 14pt georgia,palatino,times,serif;
+		font-weight: normal;
+		text-align: left;
+		
+		color: #fff;
+	}
+
+.supporting {
+	margin-top: 0px;
+	margin-left: 218px;
+	margin-bottom: 10px;
+	margin-right: 39px;
+	padding: 0px;
+}
+
+	.supporting h3 {
+		margin-top: 15px;
+		margin-left: 0px;
+		margin-bottom: 15px;
+		margin-right: 0px;
+		
+		padding-top: 1px;
+		padding-left: 0px;
+		padding-bottom: 3px;
+		padding-right: 0px;
+		
+		font: 14pt georgia,palatino,times,serif;
+		font-weight: normal;
+		text-align: left;
+		
+		background-color: transparent;
+		color: #fff;
+		border-top: 1px solid #fff;
+		border-bottom: 1px solid #fff;
+	}
+
+footer { 
+	margin-top: 25px;
+	margin-left: 0px;
+	margin-bottom: 30px;
+	margin-right: 0px;
+	
+	text-align: center; 
+	
+	background-color: transparent;
+	color: #fff;
+	border-top: 1px solid #fff;
+	border-bottom: 1px solid #fff;
+	
+}
+	footer a:link, footer a:visited { 
+		background-color: transparent;
+		margin-left: 10px;
+		margin-right: 10px; 
+	}
+	
+/******************************************************************* link list */
+
+.sidebar {
+	position: absolute;
+	margin: 0px;
+	padding: 0px;
+	
+	top: 570px; 
+	left: 50px;
+	width: 150px;
+	
+	text-align: left;
+}
